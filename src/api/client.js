@@ -1,4 +1,4 @@
-export const BASE_URL = 'http://192.168.1.7:3000';
+export const BASE_URL = 'http://10.106.40.190:3000';
 
 async function request(path, options = {}) {
   const response = await fetch(`${BASE_URL}${path}`, {
